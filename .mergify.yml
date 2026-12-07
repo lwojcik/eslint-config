@@ -3,8 +3,7 @@ pull_request_rules:
     conditions:
       - author=dependabot[bot]
       - -conflict
-      - check-success=continuous-integration/appveyor/branch
-      - check-success=continuous-integration/appveyor/pr
+      - "check-success=ci/circleci: test"
     actions:
       merge:
         method: squash
@@ -18,8 +17,7 @@ pull_request_rules:
 
   - name: Automatic merge of owner-made PRs for main when CI passes and owner approves
     conditions:
-      - check-success=continuous-integration/appveyor/branch
-      - check-success=continuous-integration/appveyor/pr
+      - "check-success=ci/circleci: test"
       - author=lwojcik
       - base=main
       - -conflict
@@ -31,8 +29,7 @@ pull_request_rules:
 
   - name: Automatic merge of PRs for main when CI passes and owner approves
     conditions:
-      - check-success=continuous-integration/appveyor/branch
-      - check-success=continuous-integration/appveyor/pr
+      - "check-success=ci/circleci: test"
       - author!=lwojcik
       - author!=dependabot[bot]
       - -conflict

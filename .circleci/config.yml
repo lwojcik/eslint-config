@@ -1,0 +1,23 @@
+version: 2.1
+
+orbs:
+  codecov: codecov/codecov@6.1.0
+
+jobs:
+  test:
+    docker:
+      - image: cimg/node:lts
+    environment:
+      HUSKY: "0"
+    steps:
+      - checkout
+      - run: npm ci
+      - run: npm run format:check
+      - run: npm run typecheck
+      - run: npm run test:coverage
+      - codecov/upload
+
+workflows:
+  ci:
+    jobs:
+      - test
