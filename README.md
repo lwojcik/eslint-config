@@ -1,8 +1,8 @@
 # @lwojcik/eslint-config
 
 [![npm version](https://img.shields.io/npm/v/%40lwojcik%2Feslint-config)](https://www.npmjs.com/package/@lwojcik/eslint-config)
+[![CircleCI](https://dl.circleci.com/status-badge/img/circleci/V1dwBRtheV4cbV1fcyMadH/WLiuTxsPrWqRBEjNbSEwSi/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/V1dwBRtheV4cbV1fcyMadH/WLiuTxsPrWqRBEjNbSEwSi/tree/main)
 [![codecov](https://codecov.io/gh/lwojcik/eslint-config/graph/badge.svg)](https://codecov.io/gh/lwojcik/eslint-config)
-[![CircleCI](https://dl.circleci.com/status-badge/img/gh/lwojcik/eslint-config/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/lwojcik/eslint-config/tree/main)
 
 A heavily opinionated ESLint config factory for TypeScript projects, focused on enforcing functional style and security.
 
