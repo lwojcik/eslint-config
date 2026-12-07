@@ -158,5 +158,9 @@
     "@darraghor/eslint-plugin-nestjs-typed": {
       "optional": true
     }
+  },
+  "allowScripts": {
+    "@scarf/scarf": false,
+    "fsevents": false
   }
 }
