@@ -7,7 +7,6 @@ jobs:
   test:
     docker:
       - image: cimg/node:lts
-    resource_class: small
     environment:
       HUSKY: "0"
     steps:
